@@ -1,0 +1,28 @@
+# Core dependencies
+ollama>=0.1.0
+Pillow>=10.0.0
+numpy>=1.24.0
+pydantic>=2.0.0
+
+# API server
+fastapi>=0.104.0
+uvicorn>=0.24.0
+python-multipart>=0.0.6
+
+# Configuration
+PyYAML>=6.0.0
+
+# CLI
+click>=8.1.0
+rich>=13.0.0
+
+# Image processing
+opencv-python>=4.8.0
+
+# Testing
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+httpx>=0.25.0
+
+# Utilities
+python-dotenv>=1.0.0
