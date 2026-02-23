@@ -7,7 +7,7 @@ from typing import Optional
 from pathlib import Path
 import tempfile
 import shutil
-
+import os
 from fastapi import FastAPI, File, UploadFile, HTTPException, Form
 from fastapi.responses import JSONResponse
 from fastapi.middleware.cors import CORSMiddleware
@@ -48,7 +48,8 @@ async def startup_event():
     global classifier
     try:
         logger.info("Initializing Image Classifier...")
-        classifier = ImageClassifier()
+        classifier = ImageClassifier(host=os.getenv("OLLAMA_HOST", "http://localhost:11434"))
+
         
         # Check dependencies
         deps = classifier.check_dependencies()
